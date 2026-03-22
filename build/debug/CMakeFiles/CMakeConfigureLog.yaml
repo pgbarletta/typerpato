@@ -1,0 +1,290 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Linux - 6.8.0-106-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/CMakeScratch/TryCompile-oBTPeC"
+      binary: "/home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/CMakeScratch/TryCompile-oBTPeC"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/CMakeScratch/TryCompile-oBTPeC'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_29d63/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_29d63.dir/build.make CMakeFiles/cmTC_29d63.dir/build
+        gmake[1]: Entering directory '/home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/CMakeScratch/TryCompile-oBTPeC'
+        Building CXX object CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        Target: x86_64-pc-linux-gnu
+        Configured with: /home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/sources/gcc-15.2.0/configure --prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/application --program-suffix= --infodir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=x86_64-pc-linux-gnu --with-pkgversion='xPack GCC x86_64' --with-dwarf2 --with-diagnostics-color=auto --with-libiconv-prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-gmp=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-isl=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpc=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpfr=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-zstd=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-system-zlib --without-cuda-driver --enable-languages=c,c++,objc,obj-c++,lto,fortran --enable-objc-gc=auto --enable-checking=release --enable-lto --enable-plugin --enable-__cxa_atexit --enable-cet=auto --enable-cloog-backend=isl --enable-default-pie --enable-libgomp --enable-libssp --enable-default-ssp --enable-libatomic --enable-graphite --enable-libquadmath --enable-libquadmath-support --enable-libstdcxx --enable-libstdcxx-backtrace --enable-libstdcxx-time=yes --enable-libstdcxx-visibility --enable-libstdcxx-threads --enable-static --with-default-libstdcxx-abi=new --enable-pie-tools --enable-gold --disable-nls --disable-libstdcxx-debug --disable-libstdcxx-pch --disable-install-libiberty --disable-werror --enable-shared --enable-threads=posix --enable-bootstrap --with-stage1-ldflags=' -static-libstdc++ -static-libgcc' --with-boot-ldflags=' -v -static-libstdc++ -static-libgcc  -O2 -Wl,--gc-sections -L/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath-link,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib' --enable-multilib --enable-multiarch --with-arch=x86-64 --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64 --with-tune=generic --enable-libmpx --with-pic --with-stabs --with-gnu-as --with-gnu-ld --with-linker-hash-style=gnu --enable-clocale=gnu --enable-gnu-unique-object --enable-gnu-indirect-function --enable-linker-build-id
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (xPack GCC x86_64) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_29d63.dir/'
+         /opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -iprefix /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/ -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_29d63.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/cc9zQFho.s
+        GNU C++17 (xPack GCC x86_64) version 15.2.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0"
+        ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/x86_64-pc-linux-gnu"
+        ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/backward"
+        ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu"
+        ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed"
+        ignoring nonexistent directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/x86_64-pc-linux-gnu
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/backward
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed
+         /usr/local/include
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: bba48efb1e2284292badd292f469a932
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_29d63.dir/'
+         /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/bin/as -v --64 -o CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc9zQFho.s
+        GNU assembler version 2.45 (x86_64-pc-linux-gnu) using BFD version (xPack binutils x86_64) 2.45
+        COMPILER_PATH=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/bin/
+        LIBRARY_PATH=/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64/:/lib/x86_64-linux-gnu/:/lib/../lib64/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib64/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_29d63
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_29d63.dir/link.txt --verbose=1
+        /usr/bin/c++  -v CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_29d63 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: /home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/sources/gcc-15.2.0/configure --prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/application --program-suffix= --infodir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=x86_64-pc-linux-gnu --with-pkgversion='xPack GCC x86_64' --with-dwarf2 --with-diagnostics-color=auto --with-libiconv-prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-gmp=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-isl=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpc=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpfr=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-zstd=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-system-zlib --without-cuda-driver --enable-languages=c,c++,objc,obj-c++,lto,fortran --enable-objc-gc=auto --enable-checking=release --enable-lto --enable-plugin --enable-__cxa_atexit --enable-cet=auto --enable-cloog-backend=isl --enable-default-pie --enable-libgomp --enable-libssp --enable-default-ssp --enable-libatomic --enable-graphite --enable-libquadmath --enable-libquadmath-support --enable-libstdcxx --enable-libstdcxx-backtrace --enable-libstdcxx-time=yes --enable-libstdcxx-visibility --enable-libstdcxx-threads --enable-static --with-default-libstdcxx-abi=new --enable-pie-tools --enable-gold --disable-nls --disable-libstdcxx-debug --disable-libstdcxx-pch --disable-install-libiberty --disable-werror --enable-shared --enable-threads=posix --enable-bootstrap --with-stage1-ldflags=' -static-libstdc++ -static-libgcc' --with-boot-ldflags=' -v -static-libstdc++ -static-libgcc  -O2 -Wl,--gc-sections -L/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath-link,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib' --enable-multilib --enable-multiarch --with-arch=x86-64 --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64 --with-tune=generic --enable-libmpx --with-pic --with-stabs --with-gnu-as --with-gnu-ld --with-linker-hash-style=gnu --enable-clocale=gnu --enable-gnu-unique-object --enable-gnu-indirect-function --enable-linker-build-id
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (xPack GCC x86_64) 
+        COMPILER_PATH=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/bin/
+        LIBRARY_PATH=/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64/:/lib/x86_64-linux-gnu/:/lib/../lib64/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib64/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_29d63' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_29d63.'
+         /opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/collect2 -plugin /opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/liblto_plugin.so -plugin-opt=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNoUU2.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_29d63 /lib/x86_64-linux-gnu/Scrt1.o /lib/x86_64-linux-gnu/crti.o /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtbeginS.o -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0 -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../.. -L/lib -L/usr/lib CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtendS.o /lib/x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_29d63' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_29d63.'
+        gmake[1]: Leaving directory '/home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/CMakeScratch/TryCompile-oBTPeC'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0]
+          add: [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/x86_64-pc-linux-gnu]
+          add: [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/backward]
+          add: [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include]
+          add: [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu]
+          add: [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0] ==> [/opt/xpack-gcc-15.2.0-1/include/c++/15.2.0]
+        collapse include dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/x86_64-pc-linux-gnu] ==> [/opt/xpack-gcc-15.2.0-1/include/c++/15.2.0/x86_64-pc-linux-gnu]
+        collapse include dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/backward] ==> [/opt/xpack-gcc-15.2.0-1/include/c++/15.2.0/backward]
+        collapse include dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include] ==> [/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/include]
+        collapse include dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu] ==> [/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu]
+        collapse include dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed] ==> [/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../include] ==> [/opt/xpack-gcc-15.2.0-1/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/opt/xpack-gcc-15.2.0-1/include/c++/15.2.0;/opt/xpack-gcc-15.2.0-1/include/c++/15.2.0/x86_64-pc-linux-gnu;/opt/xpack-gcc-15.2.0-1/include/c++/15.2.0/backward;/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/include;/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu;/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed;/usr/local/include;/opt/xpack-gcc-15.2.0-1/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/CMakeScratch/TryCompile-oBTPeC']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_29d63/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_29d63.dir/build.make CMakeFiles/cmTC_29d63.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/pbarletta/labo/26/typerpato/build/debug/CMakeFiles/CMakeScratch/TryCompile-oBTPeC']
+        ignore line: [Building CXX object CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: /home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/sources/gcc-15.2.0/configure --prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/application --program-suffix= --infodir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=x86_64-pc-linux-gnu --with-pkgversion='xPack GCC x86_64' --with-dwarf2 --with-diagnostics-color=auto --with-libiconv-prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-gmp=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-isl=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpc=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpfr=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-zstd=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-system-zlib --without-cuda-driver --enable-languages=c,c++,objc,obj-c++,lto,fortran --enable-objc-gc=auto --enable-checking=release --enable-lto --enable-plugin --enable-__cxa_atexit --enable-cet=auto --enable-cloog-backend=isl --enable-default-pie --enable-libgomp --enable-libssp --enable-default-ssp --enable-libatomic --enable-graphite --enable-libquadmath --enable-libquadmath-support --enable-libstdcxx --enable-libstdcxx-backtrace --enable-libstdcxx-time=yes --enable-libstdcxx-visibility --enable-libstdcxx-threads --enable-static --with-default-libstdcxx-abi=new --enable-pie-tools --enable-gold --disable-nls --disable-libstdcxx-debug --disable-libstdcxx-pch --disable-install-libiberty --disable-werror --enable-shared --enable-threads=posix --enable-bootstrap --with-stage1-ldflags=' -static-libstdc++ -static-libgcc' --with-boot-ldflags=' -v -static-libstdc++ -static-libgcc  -O2 -Wl,--gc-sections -L/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath-link,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib' --enable-multilib --enable-multiarch --with-arch=x86-64 --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64 --with-tune=generic --enable-libmpx --with-pic --with-stabs --with-gnu-as --with-gnu-ld --with-linker-hash-style=gnu --enable-clocale=gnu --enable-gnu-unique-object --enable-gnu-indirect-function --enable-linker-build-id]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (xPack GCC x86_64) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_29d63.dir/']
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -iprefix /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/ -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_29d63.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/cc9zQFho.s]
+        ignore line: [GNU C++17 (xPack GCC x86_64) version 15.2.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0"]
+        ignore line: [ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/x86_64-pc-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/backward"]
+        ignore line: [ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0]
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/x86_64-pc-linux-gnu]
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../include/c++/15.2.0/backward]
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include]
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed/x86_64-linux-gnu]
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: bba48efb1e2284292badd292f469a932]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_29d63.dir/']
+        ignore line: [ /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/bin/as -v --64 -o CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc9zQFho.s]
+        ignore line: [GNU assembler version 2.45 (x86_64-pc-linux-gnu) using BFD version (xPack binutils x86_64) 2.45]
+        ignore line: [COMPILER_PATH=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64/:/lib/x86_64-linux-gnu/:/lib/../lib64/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib64/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_29d63]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_29d63.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_29d63 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: /home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/sources/gcc-15.2.0/configure --prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/application --program-suffix= --infodir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=x86_64-pc-linux-gnu --with-pkgversion='xPack GCC x86_64' --with-dwarf2 --with-diagnostics-color=auto --with-libiconv-prefix=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-gmp=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-isl=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpc=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-mpfr=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-zstd=/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install --with-system-zlib --without-cuda-driver --enable-languages=c,c++,objc,obj-c++,lto,fortran --enable-objc-gc=auto --enable-checking=release --enable-lto --enable-plugin --enable-__cxa_atexit --enable-cet=auto --enable-cloog-backend=isl --enable-default-pie --enable-libgomp --enable-libssp --enable-default-ssp --enable-libatomic --enable-graphite --enable-libquadmath --enable-libquadmath-support --enable-libstdcxx --enable-libstdcxx-backtrace --enable-libstdcxx-time=yes --enable-libstdcxx-visibility --enable-libstdcxx-threads --enable-static --with-default-libstdcxx-abi=new --enable-pie-tools --enable-gold --disable-nls --disable-libstdcxx-debug --disable-libstdcxx-pch --disable-install-libiberty --disable-werror --enable-shared --enable-threads=posix --enable-bootstrap --with-stage1-ldflags=' -static-libstdc++ -static-libgcc' --with-boot-ldflags=' -v -static-libstdc++ -static-libgcc  -O2 -Wl,--gc-sections -L/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath-link,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib -Wl,-rpath,/home/runner/work/gcc-xpack/gcc-xpack/build-assets/build/linux-x64/x86_64-pc-linux-gnu/install/lib' --enable-multilib --enable-multiarch --with-arch=x86-64 --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64 --with-tune=generic --enable-libmpx --with-pic --with-stabs --with-gnu-as --with-gnu-ld --with-linker-hash-style=gnu --enable-clocale=gnu --enable-gnu-unique-object --enable-gnu-indirect-function --enable-linker-build-id]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (xPack GCC x86_64) ]
+        ignore line: [COMPILER_PATH=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64/:/lib/x86_64-linux-gnu/:/lib/../lib64/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib64/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib/:/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_29d63' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_29d63.']
+        link line: [ /opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/collect2 -plugin /opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/liblto_plugin.so -plugin-opt=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNoUU2.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_29d63 /lib/x86_64-linux-gnu/Scrt1.o /lib/x86_64-linux-gnu/crti.o /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtbeginS.o -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0 -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib -L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../.. -L/lib -L/usr/lib CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtendS.o /lib/x86_64-linux-gnu/crtn.o]
+          arg [/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/opt/xpack-gcc-15.2.0-1/bin/../libexec/gcc/x86_64-pc-linux-gnu/15.2.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccJNoUU2.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_29d63] ==> ignore
+          arg [/lib/x86_64-linux-gnu/Scrt1.o] ==> obj [/lib/x86_64-linux-gnu/Scrt1.o]
+          arg [/lib/x86_64-linux-gnu/crti.o] ==> obj [/lib/x86_64-linux-gnu/crti.o]
+          arg [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtbeginS.o] ==> obj [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtbeginS.o]
+          arg [-L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0] ==> dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0]
+          arg [-L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc] ==> dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc]
+          arg [-L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64] ==> dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib] ==> dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib]
+          arg [-L/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../..] ==> dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [CMakeFiles/cmTC_29d63.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtendS.o] ==> obj [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtendS.o]
+          arg [/lib/x86_64-linux-gnu/crtn.o] ==> obj [/lib/x86_64-linux-gnu/crtn.o]
+        collapse obj [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtbeginS.o] ==> [/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtbeginS.o]
+        collapse obj [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtendS.o] ==> [/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtendS.o]
+        collapse library dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0] ==> [/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0]
+        collapse library dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc] ==> [/opt/xpack-gcc-15.2.0-1/lib/gcc]
+        collapse library dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../lib64] ==> [/opt/xpack-gcc-15.2.0-1/lib64]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../../../x86_64-pc-linux-gnu/lib] ==> [/opt/xpack-gcc-15.2.0-1/x86_64-pc-linux-gnu/lib]
+        collapse library dir [/opt/xpack-gcc-15.2.0-1/bin/../lib/gcc/x86_64-pc-linux-gnu/15.2.0/../../..] ==> [/opt/xpack-gcc-15.2.0-1/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib/x86_64-linux-gnu/Scrt1.o;/lib/x86_64-linux-gnu/crti.o;/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtbeginS.o;/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0/crtendS.o;/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/opt/xpack-gcc-15.2.0-1/lib/gcc/x86_64-pc-linux-gnu/15.2.0;/opt/xpack-gcc-15.2.0-1/lib/gcc;/opt/xpack-gcc-15.2.0-1/lib64;/lib/x86_64-linux-gnu;/lib64;/usr/lib/x86_64-linux-gnu;/usr/lib64;/opt/xpack-gcc-15.2.0-1/x86_64-pc-linux-gnu/lib;/opt/xpack-gcc-15.2.0-1/lib;/lib;/usr/lib]
+        implicit fwks: []
+      
+      
+...

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/pbarletta/labo/26/typerpato/build/debug",
+  "command": "/usr/bin/c++  -I/home/pbarletta/labo/26/typerpato/include -g -std=gnu++20 -o CMakeFiles/example.dir/examples/main.cpp.o -c /home/pbarletta/labo/26/typerpato/examples/main.cpp",
+  "file": "/home/pbarletta/labo/26/typerpato/examples/main.cpp",
+  "output": "CMakeFiles/example.dir/examples/main.cpp.o"
+}
+]
